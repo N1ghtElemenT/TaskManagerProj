@@ -79,3 +79,13 @@ coverage/
 *.log
 
 # Keep package lock if you intentionally commit it; otherwise uncomment above
+
+# Project scripts and personal files
+# Ignore setup scripts that are not required for most contributors
+setup.sh
+setup.bat
+
+# Personal/optional Markdown files
+# If you want to ignore all Markdown files (not recommended for project docs),
+# uncomment the line below.
+*.md
