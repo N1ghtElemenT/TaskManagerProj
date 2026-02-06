@@ -1,0 +1,81 @@
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*.local
+npm-debug.log*
+.yarn-integrity
+.pnp.*
+.cache/
+coverage/
+
+# Vite / build
+*.local
+.vite/
+
+# Editor directories and files
+.vscode/
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sw?
+
+# Lock files (keep if you commit them intentionally)
+# package-lock.json
+# yarn.lock
+
+# Logs
+logs
+*.log
+lerna-debug.log*
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backend (.NET)
+# Ignore build outputs
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Database files (LocalDB, SQLite etc.)
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Secret manager and user secrets
+secrets.json
+secrets.*.json
+
+# NuGet
+*.nupkg
+# Uncomment if you want to ignore packages folder
+#packages/
+
+# Rider
+.idea/
+*.iml
+
+# Test results
+*.trx
+TestResults/
+
+# Coverage
+coverage/
+
+# Misc
+*.log
+
+# Keep package lock if you intentionally commit it; otherwise uncomment above
